@@ -1,8 +1,8 @@
 {
-  "last_update": "2026-12-03 21:11:24",
-  "dateStr": "2026-12-03",
-  "timeStr": "21:11",
-  "tgUpdatedAt": 1796321484395,
+  "last_update": "2026-12-04 12:41:37",
+  "dateStr": "2026-12-04",
+  "timeStr": "12:41",
+  "tgUpdatedAt": 1796377297114,
   "source": "Lirtna",
   "sourceUrl": "https://lirtna.com/",
   "newSyp": 154.5,
@@ -15,5 +15,5 @@
   "gold18Syp": 13000.0,
   "gold21Syp": 15200.0,
   "gold24Syp": 17500.0,
-  "goldOzUsd": 3749.22
+  "goldOzUsd": 3639.53
 }
