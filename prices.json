@@ -1,19 +1,19 @@
 {
-  "last_update": "2026-12-30 09:32:26",
+  "last_update": "2026-12-30 18:13:00",
   "dateStr": "2026-12-30",
-  "timeStr": "09:32",
-  "tgUpdatedAt": 1798612346846,
+  "timeStr": "18:13",
+  "tgUpdatedAt": 1798643580619,
   "source": "Lirtna",
   "sourceUrl": "https://lirtna.com/",
-  "newSyp": 143.0,
-  "oldSyp": 14300.0,
+  "newSyp": 142.75,
+  "oldSyp": 14275.0,
   "buyNewSyp": 142.0,
   "buySyp": 14200.0,
   "trySyp": 2.77,
   "tryBuySyp": 2.73,
-  "tryRate": 51.6245,
+  "tryRate": 51.5343,
   "gold18Syp": 13000.0,
   "gold21Syp": 15200.0,
   "gold24Syp": 17500.0,
-  "goldOzUsd": 3554.28
+  "goldOzUsd": 3537.38
 }
